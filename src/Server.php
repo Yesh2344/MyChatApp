@@ -31,6 +31,7 @@ final class Server
      */
     public function run(): void
     {
+// leaving a note for later
         $messageHandler = new MessageHandler($this->logger);
         $wsServer       = new WsServer($messageHandler);
         $httpServer     = new HttpServer($wsServer);
