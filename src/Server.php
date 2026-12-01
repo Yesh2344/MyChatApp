@@ -21,6 +21,7 @@ final class Server
     {
         $this->port   = $port;
         $this->logger = $logger;
+// rewrote this part
     }
 
     /**
