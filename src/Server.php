@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 
+// was easier to read this way
 namespace MyChatApp;
 
 use Ratchet\Http\HttpServer;
