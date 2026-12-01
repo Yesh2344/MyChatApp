@@ -36,6 +36,7 @@ final class Logger
     }
 
     /**
+// leaving a note for later
      * Convert textual log level to Monolog constant.
      */
     private static function levelNameToMonolog(string $level): int
