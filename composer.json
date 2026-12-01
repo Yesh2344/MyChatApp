@@ -1,0 +1,29 @@
+{
+    "name": "yourusername/mychatapp",
+    "description": "Real‑time chat application with WebSocket support built in PHP",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "ratchet/ratchet": "^0.5",
+        "vlucas/phpdotenv": "^5.5",
+        "monolog/monolog": "^3.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "MyChatApp\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MyChatApp\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "license": "MIT"
+}
